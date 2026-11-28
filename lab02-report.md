@@ -47,7 +47,7 @@
 - `.gitignore`: **створено**; містить правила для Python cache, віртуального середовища, файлів редакторів і `.env`.
 - GitHub Issue: **[Issue #1](https://github.com/markkyrychuk-ai/lab-02-git-workflow/issues/1)** — додати приклад конвертації до README.
 - PR, що закриває Issue: **[PR #2](https://github.com/markkyrychuk-ai/lab-02-git-workflow/pull/2)** містить `Closes #1`; Issue закриється після злиття PR.
-- Тег і опублікований GitHub Release `v1.0.0`: **не створено**; це потребує GitHub remote.
+- Тег і опублікований GitHub Release `v1.0.0`: **ще не створено**; PR #2 відкритий, тож реліз варто публікувати після review і злиття змін у `main`.
 - CHANGELOG: **створено**; у ньому зазначено, що версія підготовлена, але ще не випущена.
 
 ## Особистий внесок
