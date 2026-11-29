@@ -108,8 +108,6 @@ git commit -m "fix: resolve README merge conflict"
 
 - [Публічний GitHub-репозиторій](https://github.com/markkyrychuk-ai/lab-02-git-workflow).
 - [Звіт: ПІБ, група, внесок, гілки, коміти та опис конфлікту](./lab02-report.md).
-- [Короткі відповіді на контрольні запитання](./control-questions.md).
-- [Скріншот diff коміту, що розв'язав конфлікт](./evidence/merge-conflict-resolution.png); сам коміт [e502a13](https://github.com/markkyrychuk-ai/lab-02-git-workflow/commit/e502a13261cdcaa3f3253cb291dc3b069d6799d7).
 - Для рівня 3: [Issue #1](https://github.com/markkyrychuk-ai/lab-02-git-workflow/issues/1), [злитий PR #2 (`Closes #1`)](https://github.com/markkyrychuk-ai/lab-02-git-workflow/pull/2) та [опублікований реліз `v1.0.0`](https://github.com/markkyrychuk-ai/lab-02-git-workflow/releases/tag/v1.0.0).
 
 Роботу виконано індивідуально, тому до репозиторію додано один звіт. Незалежного командного code review не було; це зазначено у звіті.
