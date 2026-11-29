@@ -46,14 +46,11 @@
 
 У гілках `feature/readme-cli-details` та `feature/readme-module-details` по-різному змінено той самий абзац у `README.md`. Після злиття змін Git позначив конфлікт. Описи поєднано в узгоджений текст, маркери конфлікту прибрано, результат зафіксовано комітом із двома батьківськими комітами [e502a13](https://github.com/markkyrychuk-ai/lab-02-git-workflow/commit/e502a13261cdcaa3f3253cb291dc3b069d6799d7).
 
-Скріншот diff коміту розв'язання: [evidence/merge-conflict-resolution.png](./evidence/merge-conflict-resolution.png). Він показує фінальне узгодження рядка в `README.md`; окремий скриншот редактора з нерозв'язаним конфліктом під час початкового виконання не зберігся.
-
 ### Issues, реліз і документування
 
 - [Issue #1](https://github.com/markkyrychuk-ai/lab-02-git-workflow/issues/1) описував додавання прикладу конвертації до README; його закрито після злиття PR #2.
 - [CHANGELOG](./CHANGELOG.md) описує можливості версії 1.0.0.
 - Тег `v1.0.0` і [опублікований GitHub Release](https://github.com/markkyrychuk-ai/lab-02-git-workflow/releases/tag/v1.0.0) створено.
-- Короткі відповіді на контрольні запитання винесено в окремий файл [control-questions.md](./control-questions.md).
 - Команди Git виконувалися в терміналі; роботу через VS Code Source Control та вбудований редактор конфліктів не зафіксовано.
 
 ### Особистий внесок
