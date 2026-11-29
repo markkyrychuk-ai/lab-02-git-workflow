@@ -8,7 +8,7 @@
 - Група: **ІПЗ-21**
 - Формат: **індивідуальне виконання**
 - Роль: **розробник; самостійно виконав перевірку змін**
-- GitHub: [markkyrychuk-ai/lab-02-git-workflow](https://github.com/markkyrychuk-ai/lab-02-git-workflow) (приватний репозиторій)
+- GitHub: [markkyrychuk-ai/lab-02-git-workflow](https://github.com/markkyrychuk-ai/lab-02-git-workflow) (публічний репозиторій)
 
 ### Мета
 
@@ -36,18 +36,17 @@
 
 ### Гілки, коміти та Pull Request
 
-Створені гілки: `feature/project-documentation`, `feature/readme-cli-details`, `feature/readme-module-details`, `feature/converter-example`.
+Створені гілки: [feature/project-documentation](https://github.com/markkyrychuk-ai/lab-02-git-workflow/tree/feature/project-documentation), [feature/readme-cli-details](https://github.com/markkyrychuk-ai/lab-02-git-workflow/tree/feature/readme-cli-details), [feature/readme-module-details](https://github.com/markkyrychuk-ai/lab-02-git-workflow/tree/feature/readme-module-details), [feature/converter-example](https://github.com/markkyrychuk-ai/lab-02-git-workflow/tree/feature/converter-example).
 
-- Початковий коміт: [ee0191f](https://github.com/markkyrychuk-ai/lab-02-git-workflow/commit/ee0191f19a48d27dad568c93bf1dbd5d2e1d510e).
-- Розв'язання навчального конфлікту: [e502a13](https://github.com/markkyrychuk-ai/lab-02-git-workflow/commit/e502a13261cdcaa3f3253cb291dc3b069d6799d7).
+- [Повна історія моїх комітів](https://github.com/markkyrychuk-ai/lab-02-git-workflow/commits/main/?author=markkyrychuk-ai): початковий коміт [ee0191f](https://github.com/markkyrychuk-ai/lab-02-git-workflow/commit/ee0191f19a48d27dad568c93bf1dbd5d2e1d510e), документація модулів [6d875e2](https://github.com/markkyrychuk-ai/lab-02-git-workflow/commit/6d875e205b894d3d81c9044047346aaff3de5f2e) і меню [bc08dcb](https://github.com/markkyrychuk-ai/lab-02-git-workflow/commit/bc08dcb72593a7ae0b8f579e153d7249229e50b1), розв'язання конфлікту [e502a13](https://github.com/markkyrychuk-ai/lab-02-git-workflow/commit/e502a13261cdcaa3f3253cb291dc3b069d6799d7), завершення PR та Issue [4b63ffd](https://github.com/markkyrychuk-ai/lab-02-git-workflow/commit/4b63ffd364222ec91098ddffb494acb10cbe123c), фіналізація звіту [1f27ed3](https://github.com/markkyrychuk-ai/lab-02-git-workflow/commit/1f27ed33fbeb664446481d99e0c525fb4caf5a9d) і запис про реліз [2aa8214](https://github.com/markkyrychuk-ai/lab-02-git-workflow/commit/2aa82149e38b2aefe4982356a3da07abf00996aa).
 - PR [#2](https://github.com/markkyrychuk-ai/lab-02-git-workflow/pull/2) з гілки `feature/converter-example` у `main` було злито. Опис PR містив `Closes #1`, тому пов'язаний [Issue #1](https://github.com/markkyrychuk-ai/lab-02-git-workflow/issues/1) закрився.
 - Незалежний code review не проводився: роботу виконано самостійно. PR злитий після власної перевірки; це не замінює командного схвалення, яке описане в методичці.
 
 ### Навчальний конфлікт злиття
 
-У гілках `feature/readme-cli-details` та `feature/readme-module-details` по-різному змінено той самий абзац у `README.md`. Під час `git merge main` Git позначив конфлікт. Обидва описи об'єднано в узгоджений текст, службові маркери прибрано, результат зафіксовано комітом [e502a13](https://github.com/markkyrychuk-ai/lab-02-git-workflow/commit/e502a13261cdcaa3f3253cb291dc3b069d6799d7).
+У гілках `feature/readme-cli-details` та `feature/readme-module-details` по-різному змінено той самий абзац у `README.md`. Після злиття змін Git позначив конфлікт. Описи поєднано в узгоджений текст, маркери конфлікту прибрано, результат зафіксовано комітом із двома батьківськими комітами [e502a13](https://github.com/markkyrychuk-ai/lab-02-git-workflow/commit/e502a13261cdcaa3f3253cb291dc3b069d6799d7).
 
-Скріншот конфлікту з редактора до цього звіту не додано; під час захисту можна показати історію комітів і сам коміт розв'язання конфлікту у GitHub.
+Скріншот diff коміту розв'язання: [evidence/merge-conflict-resolution.png](./evidence/merge-conflict-resolution.png). Він показує фінальне узгодження рядка в `README.md`; окремий скриншот редактора з нерозв'язаним конфліктом під час початкового виконання не зберігся.
 
 ### Issues, реліз і документування
 
@@ -65,6 +64,6 @@
 
 Я закріпив роботу з локальним і віддаленим репозиторіями, комітами, гілками, Pull Request та злиттям. Під час навчальної вправи відтворив merge-конфлікт у README, поєднав обидві версії й зафіксував виправлення окремим комітом. Через індивідуальне виконання незалежного командного review не було.
 
-### Примітка щодо доступу викладача
+### Доступ викладача
 
-Репозиторій приватний, щоб не публікувати персональні дані студента. Щоб викладач міг перевірити його вміст, власник має запросити викладача як collaborator у GitHub; для цього потрібен GitHub username викладача.
+Репозиторій зроблено публічним, тому викладач може відкрити файли та історію без запрошення: [відкрити репозиторій](https://github.com/markkyrychuk-ai/lab-02-git-workflow).
