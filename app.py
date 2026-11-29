@@ -1,5 +1,7 @@
 """Головне меню навчального набору Python-утиліт."""
 
+import math
+
 from calculator import calculate
 from converter import convert_kilometers_to_miles
 from password_generator import generate_password
@@ -30,9 +32,9 @@ def main() -> None:
 
 def _run_calculator() -> None:
     try:
-        first = float(input("Перше число: "))
+        first = _read_finite_float("Перше число: ")
         operation = input("Операція (+, -, *, /): ").strip()
-        second = float(input("Друге число: "))
+        second = _read_finite_float("Друге число: ")
         print(f"Результат: {calculate(first, operation, second):g}")
     except (ValueError, ZeroDivisionError) as error:
         print(f"Помилка: {error}")
@@ -40,11 +42,19 @@ def _run_calculator() -> None:
 
 def _run_converter() -> None:
     try:
-        kilometers = float(input("Відстань у кілометрах: "))
+        kilometers = _read_finite_float("Відстань у кілометрах: ")
         miles = convert_kilometers_to_miles(kilometers)
         print(f"{kilometers:g} км = {miles:.2f} миль")
     except ValueError as error:
         print(f"Помилка: {error}")
+
+
+def _read_finite_float(prompt: str) -> float:
+    """Зчитує скінченне число, відхиляючи NaN та нескінченність."""
+    value = float(input(prompt))
+    if not math.isfinite(value):
+        raise ValueError("введіть скінченне число")
+    return value
 
 
 def _run_password_generator() -> None:
